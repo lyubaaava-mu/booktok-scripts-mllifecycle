@@ -1,0 +1,2 @@
+eval/*.csv text eol=lf
+artifacts/*.json text eol=lf
