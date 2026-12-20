@@ -1,0 +1,10 @@
+{
+  "version": "v2",
+  "run_id": "a4c21f54ef1240d3a30ae84efc16cfd8",
+  "source_run_id": "208c899dffd645bc8ef268731bd38ec4",
+  "evaluation": "saved_responses",
+  "experiment_id": "1",
+  "registry_version": 2,
+  "metric": 0.3125,
+  "passed": false
+}

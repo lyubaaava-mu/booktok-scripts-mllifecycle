@@ -1,0 +1,46 @@
+{
+  "runs": [
+    {
+      "tasks": {
+        "evaluate": "SUCCESS",
+        "prepare": "SUCCESS",
+        "publish": "UPSTREAM_FAILED",
+        "validate": "FAILED"
+      },
+      "run": [
+        "manual__2026-12-10T00:00:00+00:00",
+        "failed"
+      ],
+      "version": "v1"
+    },
+    {
+      "tasks": {
+        "evaluate": "SUCCESS",
+        "prepare": "SUCCESS",
+        "publish": "SUCCESS",
+        "validate": "SUCCESS"
+      },
+      "run": [
+        "manual__2026-12-11T00:00:00+00:00",
+        "success"
+      ],
+      "version": "v6"
+    },
+    {
+      "tasks": {
+        "evaluate": "SUCCESS",
+        "prepare": "SUCCESS",
+        "publish": "SUCCESS",
+        "validate": "SUCCESS"
+      },
+      "run": [
+        "manual__2026-12-12T00:00:00+00:00",
+        "success"
+      ],
+      "version": "v6"
+    }
+  ],
+  "repeated_manifest_identical": true,
+  "code_commit": "1b177b6de2c06abb7ab3158797b71db499db2766",
+  "release_sha256": "ab123c023ffcccd77934a51dc057f667449bdc8d034c71d588a323bda98c9bf1"
+}

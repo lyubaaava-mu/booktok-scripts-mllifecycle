@@ -1,0 +1,10 @@
+{
+  "model": "qwen3:8b",
+  "ollama_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+  "book_sha256": "d8a124a6a39f887a657052214fdbf0019ea602245b6fefb2b7bb6cd3596c6538",
+  "service_python": "3.13.5",
+  "seed": 42,
+  "temperature": 0,
+  "code_commit": "1b177b6de2c06abb7ab3158797b71db499db2766",
+  "evaluation": "saved_responses"
+}
